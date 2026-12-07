@@ -1,5 +1,42 @@
 {
   "format": 1,
   "channel": "stable",
-  "mods": {}
+  "mods": {
+    "teach-sister": {
+      "version": "1.0.2",
+      "enabled": true,
+      "name": "Teach My Little Sister How To Drive",
+      "nameAr": "علّم أختي الصغيرة تسوق",
+      "kind": "text",
+      "access": "free",
+      "modType": "bepinex-mono",
+      "game": {
+        "store": "steam",
+        "appId": "3950270",
+        "folder": "teach sister to drive Demo",
+        "exe": "teach_sister_to_drive.exe",
+        "process": "teach_sister_to_drive"
+      },
+      "compat": [
+        {
+          "steamBuild": "26585391",
+          "file": "teach_sister_to_drive_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "BD05765D986C532441FF5D2916A8BF7A6DA325C8787AE0A3BC1F0FD903995C81"
+        },
+        {
+          "steamBuild": "27114610",
+          "file": "teach_sister_to_drive_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "6E64B866587811697D91DF86BBAEC13309B135B8CDC52B50F598B9EA90EC3502"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.2/teach-sister-1.0.2.zip",
+      "size": 1062490,
+      "sha256": "934FF2B7D50CC79EBE676BE5ED2D4C57A6C1208E257188D567C2B6996BF4D685",
+      "release": "git_teach_sister_1_0_2",
+      "statement": "smsm-release-v2\ngit_teach_sister_1_0_2\ngit_teach_sister\n1.0.2\n934ff2b7d50cc79ebe676be5ed2d4c57a6c1208e257188d567c2b6996bf4d685\n1062490\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1062490",
+      "signature": "id/+fpUaLGqkVRD9s3J2Ms5OQMYkWHGv619wtEt+t/zylN62IYxJlpYPGRQc657A1TAuW17LHk0kiOHlzdjZKw=="
+    }
+  },
+  "generated": "2026-12-07T15:40:38.220Z"
 }
