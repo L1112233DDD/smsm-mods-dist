@@ -28,7 +28,32 @@
       "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v0.10.1/teach-sister-0.10.1.zip",
       "size": 1062428,
       "sha256": "A6A3B7CFDB8CABA35F98BC4B47170537A769BA007B4F039C4DC55E8A5DC05F0F"
+    },
+    "the-walking-dead": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "The Walking Dead",
+      "nameAr": "",
+      "kind": "text",
+      "access": "free",
+      "modType": "ttarch",
+      "game": {
+        "store": "steam",
+        "appId": "207610",
+        "folder": "The Walking Dead",
+        "exe": "WalkingDead101.exe",
+        "process": "WalkingDead101"
+      },
+      "compat": [
+        {
+          "steamBuild": "244978"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/the-walking-dead-v1.0.0/the-walking-dead-1.0.0.zip",
+      "size": 17119463,
+      "sha256": "C212B01FD7AE2E091F08EF34D6712E0DC92A0FBB10024C492440F7C14DC8A928"
     }
   },
-  "generated": "2026-12-07T08:27:17.475Z"
+  "generated": "2026-12-07T08:42:32.102Z"
 }
