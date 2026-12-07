@@ -3,7 +3,7 @@
   "channel": "testing",
   "mods": {
     "teach-sister": {
-      "version": "0.10.1",
+      "version": "1.0.1",
       "enabled": true,
       "name": "Teach My Little Sister How To Drive",
       "nameAr": "علّم أختي الصغيرة تسوق",
@@ -25,9 +25,12 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v0.10.1/teach-sister-0.10.1.zip",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.1/teach-sister-1.0.1.zip",
       "size": 1062428,
-      "sha256": "A6A3B7CFDB8CABA35F98BC4B47170537A769BA007B4F039C4DC55E8A5DC05F0F"
+      "sha256": "A6A3B7CFDB8CABA35F98BC4B47170537A769BA007B4F039C4DC55E8A5DC05F0F",
+      "release": "git_teach_sister_1_0_1",
+      "statement": "smsm-release-v2\ngit_teach_sister_1_0_1\ngit_teach_sister\n1.0.1\na6a3b7cfdb8caba35f98bc4b47170537a769ba007b4f039c4dc55e8a5dc05f0f\n1062428\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1062428",
+      "signature": "KDhe6UIIE1Ag4DAuZIXfiOhYdOJ18ZsxLthI1U1A4czkbcLfPEctlIx0LXuuG+MvpF7U12f85He1biZO0kO9mA=="
     },
     "the-walking-dead": {
       "version": "1.0.0",
@@ -52,8 +55,11 @@
       "dependencies": [],
       "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/the-walking-dead-v1.0.0/the-walking-dead-1.0.0.zip",
       "size": 17119463,
-      "sha256": "C212B01FD7AE2E091F08EF34D6712E0DC92A0FBB10024C492440F7C14DC8A928"
+      "sha256": "C212B01FD7AE2E091F08EF34D6712E0DC92A0FBB10024C492440F7C14DC8A928",
+      "release": "rl_8201f82fba504375ab4bdb9227452456",
+      "statement": "smsm-release-v2\nrl_8201f82fba504375ab4bdb9227452456\ntr_0f15258a2fbe4ccb8d748e95494fa5fc\n1.0.0\nc212b01fd7ae2e091f08ef34d6712e0dc92a0fbb10024c492440f7c14dc8a928\n17119463\n207610\nThe Walking Dead\nThe Walking Dead\nWalkingDead101.exe\nWalkingDead101\nttarch\n244978\nfree\ntext\n0\n17119463",
+      "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-07T08:42:32.102Z"
+  "generated": "2026-12-07T08:59:59.322Z"
 }
