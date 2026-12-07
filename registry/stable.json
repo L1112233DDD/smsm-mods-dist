@@ -3,7 +3,7 @@
   "channel": "stable",
   "mods": {
     "teach-sister": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "enabled": true,
       "name": "Teach My Little Sister How To Drive",
       "nameAr": "علّم أختي الصغيرة تسوق",
@@ -30,13 +30,13 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.4/teach-sister-1.0.4.zip",
-      "size": 1062747,
-      "sha256": "93C030B54C06BA04BF035991CD47BC90316A4CCA0D5FA745430C1D8624480196",
-      "release": "git_teach_sister_1_0_4",
-      "statement": "smsm-release-v2\ngit_teach_sister_1_0_4\ngit_teach_sister\n1.0.4\n93c030b54c06ba04bf035991cd47bc90316a4cca0d5fa745430c1d8624480196\n1062747\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1062747",
-      "signature": "xFBC1Ul6FJFZef70Gt0NoxhgGzhZK40c7uhcdYtJcYlcI5yjwxv3RZ+kYT+xkFYegOsx8CkoYtIzzGY+hfJt0w=="
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.5/teach-sister-1.0.5.zip",
+      "size": 1063338,
+      "sha256": "550A21184FD90C3E92ADC68452ED2DE83A0FA6F75CB1D50078D4CB0E907D74F7",
+      "release": "git_teach_sister_1_0_5",
+      "statement": "smsm-release-v2\ngit_teach_sister_1_0_5\ngit_teach_sister\n1.0.5\n550a21184fd90c3e92adc68452ed2de83a0fa6f75cb1d50078d4cb0e907d74f7\n1063338\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1063338",
+      "signature": "+f/C0EwOcSLTOmBZeNw/E7attLgruVPca2kVBFu1Da6pmxcwIGme1h8Iwt4NbCBOfkLIBJZGjKlY0DvLiDyF+w=="
     }
   },
-  "generated": "2026-12-07T15:57:17.104Z"
+  "generated": "2026-12-07T16:15:21.837Z"
 }
