@@ -2,6 +2,35 @@
   "format": 1,
   "channel": "testing",
   "mods": {
+    "suzy-says": {
+      "version": "0.1.0",
+      "enabled": true,
+      "name": "Suzy Says",
+      "nameAr": "سوزي تقول",
+      "kind": "voice",
+      "access": "subscriber",
+      "modType": "construct3",
+      "game": {
+        "store": "other",
+        "folder": "SuzySays",
+        "exe": "SuzySays.exe",
+        "process": "SuzySays"
+      },
+      "compat": [
+        {
+          "file": "www/assets.dat",
+          "sha256": "7DDA98420C5B5A6EC90A16635B9F6BAD4B255029D721F86B12A24193CF45674B",
+          "note": "itch.io build of 2026-11-24 (moonbit.itch.io), 13 languages"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://api.marqan.org/launcher/v1/download",
+      "size": 5997927,
+      "sha256": "01C27808A98D08BE87C0986D8E781035DE9B546F38FAA7473DB73CDE8816AF34",
+      "release": "git_suzy_says_0_1_0",
+      "statement": "smsm-release-v3\ngit_suzy_says_0_1_0\ngit_suzy_says\n0.1.0\n01c27808a98d08be87c0986d8e781035de9b546f38faa7473db73cde8816af34\n5997927\ngm_suzysays\nother\n\nSuzy Says\nSuzySays\nSuzySays.exe\nSuzySays\nconstruct3\n0\nsubscriber\nvoice\n0\n5997927",
+      "signature": "YtR0ZlVljEXv6dX7iBEbBu+dPnqQLQXUMTFlm+Ze/viuBAYkr9k1TLUz4gXbvTIU4+hKAr7U6N0cX7NJkZ3QOg=="
+    },
     "teach-sister": {
       "version": "1.0.1",
       "enabled": true,
@@ -61,5 +90,5 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-07T08:59:59.322Z"
+  "generated": "2026-12-09T18:33:47.368Z"
 }
