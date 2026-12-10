@@ -275,9 +275,14 @@
             "url": "https://store.steampowered.com/app/261030"
           }
         ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/the-walking-dead-season-two-e7122da724aa.jpg",
+        "sha256": "E7122DA724AAD79A59F58A674F2584C72CD9E84E8FFC928FD4193B75C9ABA11F",
+        "size": 23140
       }
     }
   },
-  "generated": "2026-12-10T19:36:26.434Z",
-  "serial": 1796931386
+  "generated": "2026-12-10T19:42:35.426Z",
+  "serial": 1796931755
 }
