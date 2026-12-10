@@ -86,9 +86,9 @@
       "url": "https://api.marqan.org/launcher/v1/download",
       "size": 34752604,
       "sha256": "085DC23E7D0433BE03FFEA1554D08BA20257C7B9C9CBF74266ACF1DEF6B60D6E",
-      "release": "rl_bb98f525a0924349a7405b9124207292",
-      "statement": "smsm-release-v2\nrl_bb98f525a0924349a7405b9124207292\ntr_75a5aa26388e497da15f8a170c8c0724\n1.1.0\n085dc23e7d0433be03ffea1554d08ba20257c7b9c9cbf74266acf1def6b60d6e\n34752604\n3722330\nShift At Midnight\nShift At Midnight\nShiftAtMidnight.exe\nShiftAtMidnight\nbepinex-il2cpp\n3722330\nfree\ntext\n0\n34752604",
-      "signature": "c39WpbbqjfjkEo4Bm2/2Bwb20gr5AnWGDch6ahAZLjlVCTSL724NUmCiiQaBWHZ43O2CzObEgfx0XI3lNmoUAg=="
+      "release": "git_shift_at_midnight_1_1_0",
+      "statement": "smsm-release-v2\ngit_shift_at_midnight_1_1_0\ngit_shift_at_midnight\n1.1.0\n085dc23e7d0433be03ffea1554d08ba20257c7b9c9cbf74266acf1def6b60d6e\n34752604\n3722330\nShift At Midnight\nShift At Midnight\nShiftAtMidnight.exe\nShiftAtMidnight\nbepinex-il2cpp\n0\nsubscriber\ntext\n0\n34752604",
+      "signature": "f1ftjOFSxb5bpgXa8WDybgcUSUEkrEiLnIJkQcCFl8Z9VFjy3OavrV2pSQzDYUj7Q7y4iut0tsxOkeCTW3MV7Q=="
     },
     "suzy-says": {
       "version": "0.1.0",
@@ -183,6 +183,6 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T10:08:51.460Z",
-  "serial": 1796897331
+  "generated": "2026-12-10T10:15:01.994Z",
+  "serial": 1796897701
 }
