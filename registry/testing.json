@@ -2,6 +2,36 @@
   "format": 1,
   "channel": "testing",
   "mods": {
+    "contraband-police": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Contraband Police",
+      "nameAr": "",
+      "kind": "voice",
+      "access": "subscriber",
+      "modType": "bepinex-il2cpp",
+      "game": {
+        "store": "steam",
+        "appId": "756800",
+        "folder": "Contraband Police",
+        "exe": "ContrabandPolice.exe",
+        "process": "ContrabandPolice"
+      },
+      "compat": [
+        {
+          "steamBuild": "22125903",
+          "file": "GameAssembly.dll",
+          "sha256": "1C68EFCA43C9E9C5E0F5D1F64DE81B35FF18DE40DD7710174A8BE35DC8A00B43"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://api.marqan.org/launcher/v1/download",
+      "size": 318424576,
+      "sha256": "73F6484283F57A87D9292DDDDD7B016C30002F2C38017D92B122A3A756C58C3E",
+      "release": "rl_0d9a88fa82ec443d85f002a16979f2e7",
+      "statement": "smsm-release-v2\nrl_0d9a88fa82ec443d85f002a16979f2e7\ntr_fab58508041e4b58a54e985463bc3cf9\n1.0.0\n73f6484283f57a87d9292ddddd7b016c30002f2c38017d92b122a3a756c58c3e\n318424576\n756800\nContraband Police\nContraband Police\nContrabandPolice.exe\nContrabandPolice\nbepinex-il2cpp\n22125903\nsubscriber\nvoice\n6628\n318402234",
+      "signature": "3EYobvKP7F5xM13yqqr4yMhyuQyE5A90oQtlrGy7aV11NwHmc136vG3YQjEZpy9OX4+76VIZvMJzEV3I18IOdw=="
+    },
     "suzy-says": {
       "version": "0.1.0",
       "enabled": true,
@@ -95,5 +125,5 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-09T19:06:19.186Z"
+  "generated": "2026-12-10T01:35:17.067Z"
 }
