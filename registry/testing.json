@@ -236,8 +236,48 @@
       "release": "rl_8201f82fba504375ab4bdb9227452456",
       "statement": "smsm-release-v2\nrl_8201f82fba504375ab4bdb9227452456\ntr_0f15258a2fbe4ccb8d748e95494fa5fc\n1.0.0\nc212b01fd7ae2e091f08ef34d6712e0dc92a0fbb10024c492440f7c14dc8a928\n17119463\n207610\nThe Walking Dead\nThe Walking Dead\nWalkingDead101.exe\nWalkingDead101\nttarch\n244978\nfree\ntext\n0\n17119463",
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
+    },
+    "the-walking-dead-season-two": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "The Walking Dead: Season Two",
+      "nameAr": "",
+      "kind": "text",
+      "access": "free",
+      "modType": "ttarch",
+      "game": {
+        "store": "steam",
+        "appId": "261030",
+        "folder": "The Walking Dead Season Two",
+        "exe": "TheWalkingDead2.exe",
+        "process": "TheWalkingDead2"
+      },
+      "compat": [
+        {
+          "steamBuild": "1298753",
+          "file": "TheWalkingDead2.exe",
+          "sha256": "134949C68AFED62A23225B7E7050BDF3970DF3685F3EA432E8A33F3B01E78AA1"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/the-walking-dead-season-two-v1.0.0/the-walking-dead-season-two-1.0.0.zip",
+      "size": 1990143,
+      "sha256": "DF29CBCD3B23B5A38DC590C23CEC97D100BCAC16FA85C83A990AABB94780DE84",
+      "release": "git_the_walking_dead_season_two_1_0_0",
+      "statement": "smsm-release-v2\ngit_the_walking_dead_season_two_1_0_0\ngit_the_walking_dead_season_two\n1.0.0\ndf29cbcd3b23b5a38dc590c23cec97d100bcac16fa85c83a990aabb94780de84\n1990143\n261030\nThe Walking Dead: Season Two\nThe Walking Dead Season Two\nTheWalkingDead2.exe\nTheWalkingDead2\nttarch\n1298753\nfree\ntext\n0\n1990143",
+      "signature": "LsXQloGvooZ6FjYAeQF8HzmtgeNYGlxuiK+6snyKGuk7ViPURpsoDErxeyCPM0o0h9g2icxYzFHNEbDHtQM6bg==",
+      "card": {
+        "tagline": "ترجمة عربية للحوارات والخيارات والقوائم وصور الواجهة.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/261030"
+          }
+        ]
+      }
     }
   },
-  "generated": "2026-12-10T13:23:47.093Z",
-  "serial": 1796909027
+  "generated": "2026-12-10T19:35:06.131Z",
+  "serial": 1796931306
 }
