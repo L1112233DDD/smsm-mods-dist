@@ -170,7 +170,7 @@
       }
     },
     "teach-sister": {
-      "version": "1.0.15",
+      "version": "1.0.16",
       "enabled": true,
       "name": "Teach My Little Sister How To Drive",
       "nameAr": "علّم أختي الصغيرة تسوق",
@@ -202,12 +202,12 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.15/teach-sister-1.0.15.zip",
-      "size": 1071448,
-      "sha256": "269DAFF667D3328C471CAF2358D2801A143555E83431CE1B7292B9532A14658A",
-      "release": "git_teach_sister_1_0_15",
-      "statement": "smsm-release-v2\ngit_teach_sister_1_0_15\ngit_teach_sister\n1.0.15\n269daff667d3328c471caf2358d2801a143555e83431ce1b7292b9532a14658a\n1071448\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1071448",
-      "signature": "ZwCWa4vA2A4i0uWDfRqfvgPn+FLuFHfSEVJkMDSjEyiIf8mogaIDNVvaBiB1ZhTaqjo7lHYRM1ftZWMAlWqkvA=="
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.16/teach-sister-1.0.16.zip",
+      "size": 1077887,
+      "sha256": "20A5EFD258A20EE095F747BCA11CABEB94D11BC668B3EB33DFF935B4B6A4EDFB",
+      "release": "git_teach_sister_1_0_16",
+      "statement": "smsm-release-v2\ngit_teach_sister_1_0_16\ngit_teach_sister\n1.0.16\n20a5efd258a20ee095f747bca11cabeb94d11bc668b3eb33dff935b4b6a4edfb\n1077887\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1077887",
+      "signature": "bCBbEtnvyL+E+ycHIMz/3Z2c20UvF2ax/oA3DIB8gEyl70kwZjwFmdr7ak8oinwfclpMv53g4zt+hiqgVpFSuQ=="
     },
     "the-walking-dead": {
       "version": "1.0.0",
@@ -238,6 +238,6 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T12:51:20.640Z",
-  "serial": 1796907080
+  "generated": "2026-12-10T13:02:00.274Z",
+  "serial": 1796907720
 }
