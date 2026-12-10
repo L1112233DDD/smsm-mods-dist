@@ -65,6 +65,16 @@
         "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/edith-finch-8be9c46b9553.jpg",
         "sha256": "8BE9C46B9553F6CAA7DB30FF72B1FD15D49C6841047C9E8B2D86AB08CD122D4A",
         "size": 20939
+      },
+      "card": {
+        "tagline": "تعريب كامل ودبلجة سعودية.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/501300"
+          }
+        ]
       }
     },
     "scam-with-your-friends": {
@@ -223,6 +233,6 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T12:36:59.795Z",
-  "serial": 1796906219
+  "generated": "2026-12-10T12:50:40.321Z",
+  "serial": 1796907040
 }
