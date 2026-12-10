@@ -2,6 +2,35 @@
   "format": 1,
   "channel": "stable",
   "mods": {
+    "scam-with-your-friends": {
+      "version": "1.0.1",
+      "enabled": true,
+      "name": "Scam With Your Friends",
+      "nameAr": "",
+      "kind": "text",
+      "access": "subscriber",
+      "modType": "swyf",
+      "game": {
+        "store": "steam",
+        "appId": "4954910",
+        "folder": "Scam With Your Friends",
+        "exe": "Scam With Your Friends.exe",
+        "process": "Scam With Your Friends"
+      },
+      "compat": [
+        {
+          "any": true,
+          "note": "the launcher patches the game itself and checks every hook; checked on Steam build 26937609"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://api.marqan.org/launcher/v1/download",
+      "size": 443090,
+      "sha256": "A63B4552663C605F723EB3292A70CEB1B99702099276CEA6D4DD4DAB263A2107",
+      "release": "git_scam_with_your_friends_1_0_1",
+      "statement": "smsm-release-v2\ngit_scam_with_your_friends_1_0_1\ngit_scam_with_your_friends\n1.0.1\na63b4552663c605f723eb3292a70ceb1b99702099276cea6d4dd4dab263a2107\n443090\n4954910\nScam With Your Friends\nScam With Your Friends\nScam With Your Friends.exe\nScam With Your Friends\nswyf\n0\nsubscriber\ntext\n0\n443090",
+      "signature": "Mxbzm6hMpzt+yM1EiEjLfQHZyaHqwu+8jG5lyIPbbrCdyD2i5g8aMf57VlKH5juchlSzYtTKlQyK/64d8hlfbw=="
+    },
     "suzy-says": {
       "version": "0.1.0",
       "enabled": true,
@@ -72,5 +101,6 @@
       "signature": "FKbfVa2JEpHCkJc+OQ4sujOKsin9WHKNcCdbyu7Wg6ofuNJvLzM8uKfPfctmpaNcAd229vImNT796p2KPhVLvw=="
     }
   },
-  "generated": "2026-12-09T19:06:19.239Z"
+  "generated": "2026-12-10T09:25:16.401Z",
+  "serial": 1796894716
 }
