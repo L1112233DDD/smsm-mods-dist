@@ -2,6 +2,36 @@
   "format": 1,
   "channel": "stable",
   "mods": {
+    "contraband-police": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Contraband Police",
+      "nameAr": "",
+      "kind": "voice",
+      "access": "subscriber",
+      "modType": "bepinex-il2cpp",
+      "game": {
+        "store": "steam",
+        "appId": "756800",
+        "folder": "Contraband Police",
+        "exe": "ContrabandPolice.exe",
+        "process": "ContrabandPolice"
+      },
+      "compat": [
+        {
+          "steamBuild": "22125903",
+          "file": "GameAssembly.dll",
+          "sha256": "1C68EFCA43C9E9C5E0F5D1F64DE81B35FF18DE40DD7710174A8BE35DC8A00B43"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://api.marqan.org/launcher/v1/download",
+      "size": 318424576,
+      "sha256": "73F6484283F57A87D9292DDDDD7B016C30002F2C38017D92B122A3A756C58C3E",
+      "release": "rl_0d9a88fa82ec443d85f002a16979f2e7",
+      "statement": "smsm-release-v2\nrl_0d9a88fa82ec443d85f002a16979f2e7\ntr_fab58508041e4b58a54e985463bc3cf9\n1.0.0\n73f6484283f57a87d9292ddddd7b016c30002f2c38017d92b122a3a756c58c3e\n318424576\n756800\nContraband Police\nContraband Police\nContrabandPolice.exe\nContrabandPolice\nbepinex-il2cpp\n22125903\nsubscriber\nvoice\n6628\n318402234",
+      "signature": "3EYobvKP7F5xM13yqqr4yMhyuQyE5A90oQtlrGy7aV11NwHmc136vG3YQjEZpy9OX4+76VIZvMJzEV3I18IOdw=="
+    },
     "scam-with-your-friends": {
       "version": "1.0.2",
       "enabled": true,
@@ -99,8 +129,36 @@
       "release": "git_teach_sister_1_0_14",
       "statement": "smsm-release-v2\ngit_teach_sister_1_0_14\ngit_teach_sister\n1.0.14\na2d38ad55d9cf4745803be1d2e29498fbc2da54206ad24adb7cadea2cdd0a916\n1068723\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1068723",
       "signature": "FKbfVa2JEpHCkJc+OQ4sujOKsin9WHKNcCdbyu7Wg6ofuNJvLzM8uKfPfctmpaNcAd229vImNT796p2KPhVLvw=="
+    },
+    "the-walking-dead": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "The Walking Dead",
+      "nameAr": "",
+      "kind": "text",
+      "access": "free",
+      "modType": "ttarch",
+      "game": {
+        "store": "steam",
+        "appId": "207610",
+        "folder": "The Walking Dead",
+        "exe": "WalkingDead101.exe",
+        "process": "WalkingDead101"
+      },
+      "compat": [
+        {
+          "steamBuild": "244978"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/the-walking-dead-v1.0.0/the-walking-dead-1.0.0.zip",
+      "size": 17119463,
+      "sha256": "C212B01FD7AE2E091F08EF34D6712E0DC92A0FBB10024C492440F7C14DC8A928",
+      "release": "rl_8201f82fba504375ab4bdb9227452456",
+      "statement": "smsm-release-v2\nrl_8201f82fba504375ab4bdb9227452456\ntr_0f15258a2fbe4ccb8d748e95494fa5fc\n1.0.0\nc212b01fd7ae2e091f08ef34d6712e0dc92a0fbb10024c492440f7c14dc8a928\n17119463\n207610\nThe Walking Dead\nThe Walking Dead\nWalkingDead101.exe\nWalkingDead101\nttarch\n244978\nfree\ntext\n0\n17119463",
+      "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T09:41:29.493Z",
-  "serial": 1796895689
+  "generated": "2026-12-10T10:09:35.916Z",
+  "serial": 1796897377
 }
