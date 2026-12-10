@@ -61,6 +61,35 @@
       "statement": "smsm-release-v2\ngit_scam_with_your_friends_1_0_2\ngit_scam_with_your_friends\n1.0.2\nf420fa706b4b04f3ae62f57172700c5ef849c4973159a53f00f84f2bfd16c837\n444898\n4954910\nScam With Your Friends\nScam With Your Friends\nScam With Your Friends.exe\nScam With Your Friends\nswyf\n0\nsubscriber\ntext\n0\n444898",
       "signature": "YAtIRoTtHFJHjMwIfZ72NYcklxlQTHZXCi3KZ2n8m7I82DeQEFu/elwPaOOMWge9QbyzSlKsydlTZz4mvoMrSw=="
     },
+    "shift-at-midnight": {
+      "version": "1.1.0",
+      "enabled": true,
+      "name": "Shift At Midnight",
+      "nameAr": "",
+      "kind": "text",
+      "access": "subscriber",
+      "modType": "bepinex-il2cpp",
+      "game": {
+        "store": "steam",
+        "appId": "3722330",
+        "folder": "Shift At Midnight",
+        "exe": "ShiftAtMidnight.exe",
+        "process": "ShiftAtMidnight"
+      },
+      "compat": [
+        {
+          "any": true,
+          "note": "no build recorded on the games platform (it held \"3722330\")"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://api.marqan.org/launcher/v1/download",
+      "size": 34752604,
+      "sha256": "085DC23E7D0433BE03FFEA1554D08BA20257C7B9C9CBF74266ACF1DEF6B60D6E",
+      "release": "git_shift_at_midnight_1_1_0",
+      "statement": "smsm-release-v2\ngit_shift_at_midnight_1_1_0\ngit_shift_at_midnight\n1.1.0\n085dc23e7d0433be03ffea1554d08ba20257c7b9c9cbf74266acf1def6b60d6e\n34752604\n3722330\nShift At Midnight\nShift At Midnight\nShiftAtMidnight.exe\nShiftAtMidnight\nbepinex-il2cpp\n0\nsubscriber\ntext\n0\n34752604",
+      "signature": "f1ftjOFSxb5bpgXa8WDybgcUSUEkrEiLnIJkQcCFl8Z9VFjy3OavrV2pSQzDYUj7Q7y4iut0tsxOkeCTW3MV7Q=="
+    },
     "suzy-says": {
       "version": "0.1.0",
       "enabled": true,
@@ -159,6 +188,6 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T10:09:35.916Z",
-  "serial": 1796897377
+  "generated": "2026-12-10T10:15:16.313Z",
+  "serial": 1796897716
 }
