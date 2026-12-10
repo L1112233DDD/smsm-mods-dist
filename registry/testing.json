@@ -170,7 +170,7 @@
       }
     },
     "teach-sister": {
-      "version": "1.0.1",
+      "version": "1.0.15",
       "enabled": true,
       "name": "Teach My Little Sister How To Drive",
       "nameAr": "علّم أختي الصغيرة تسوق",
@@ -189,15 +189,25 @@
           "steamBuild": "26585391",
           "file": "teach_sister_to_drive_Data/Managed/Assembly-CSharp.dll",
           "sha256": "BD05765D986C532441FF5D2916A8BF7A6DA325C8787AE0A3BC1F0FD903995C81"
+        },
+        {
+          "steamBuild": "27114610",
+          "file": "teach_sister_to_drive_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "6E64B866587811697D91DF86BBAEC13309B135B8CDC52B50F598B9EA90EC3502"
+        },
+        {
+          "steamBuild": "27286533",
+          "file": "teach_sister_to_drive_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "79278AD279C80EE14E1EDA192BE3700EFF89B6F8E2F9BE818EEDAF7665853456"
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.1/teach-sister-1.0.1.zip",
-      "size": 1062428,
-      "sha256": "A6A3B7CFDB8CABA35F98BC4B47170537A769BA007B4F039C4DC55E8A5DC05F0F",
-      "release": "git_teach_sister_1_0_1",
-      "statement": "smsm-release-v2\ngit_teach_sister_1_0_1\ngit_teach_sister\n1.0.1\na6a3b7cfdb8caba35f98bc4b47170537a769ba007b4f039c4dc55e8a5dc05f0f\n1062428\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1062428",
-      "signature": "KDhe6UIIE1Ag4DAuZIXfiOhYdOJ18ZsxLthI1U1A4czkbcLfPEctlIx0LXuuG+MvpF7U12f85He1biZO0kO9mA=="
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/teach-sister-v1.0.15/teach-sister-1.0.15.zip",
+      "size": 1071448,
+      "sha256": "269DAFF667D3328C471CAF2358D2801A143555E83431CE1B7292B9532A14658A",
+      "release": "git_teach_sister_1_0_15",
+      "statement": "smsm-release-v2\ngit_teach_sister_1_0_15\ngit_teach_sister\n1.0.15\n269daff667d3328c471caf2358d2801a143555e83431ce1b7292b9532a14658a\n1071448\n3950270\nTeach My Little Sister How To Drive\nteach sister to drive Demo\nteach_sister_to_drive.exe\nteach_sister_to_drive\nbepinex-mono\n26585391\nfree\ntext\n0\n1071448",
+      "signature": "ZwCWa4vA2A4i0uWDfRqfvgPn+FLuFHfSEVJkMDSjEyiIf8mogaIDNVvaBiB1ZhTaqjo7lHYRM1ftZWMAlWqkvA=="
     },
     "the-walking-dead": {
       "version": "1.0.0",
@@ -228,6 +238,6 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T12:50:36.477Z",
-  "serial": 1796907036
+  "generated": "2026-12-10T12:51:20.640Z",
+  "serial": 1796907080
 }
