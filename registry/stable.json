@@ -60,7 +60,12 @@
       "sha256": "80FE16D7952CDF0577B36C732241DC44D3C9398765D5AE69958B3E6B9C90F0DB",
       "release": "git_edith_finch_1_0_0",
       "statement": "smsm-release-v2\ngit_edith_finch_1_0_0\ngit_edith_finch\n1.0.0\n80fe16d7952cdf0577b36c732241dc44d3c9398765d5ae69958b3e6b9c90f0db\n168375763\n501300\nWhat Remains of Edith Finch\nEdithFinch\nFinchGame.exe\nFinchGame\npak\n1905104\nsubscriber\nvoice\n0\n168375763",
-      "signature": "Sz99jRskljN7zg6W1/f+WfFcRi0WrelavlUXHEAunwfrUwvq60nmr4F6bzXJ6lRjfnnhdc9j0nK5zgKdG3eQiA=="
+      "signature": "Sz99jRskljN7zg6W1/f+WfFcRi0WrelavlUXHEAunwfrUwvq60nmr4F6bzXJ6lRjfnnhdc9j0nK5zgKdG3eQiA==",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/edith-finch-8be9c46b9553.jpg",
+        "sha256": "8BE9C46B9553F6CAA7DB30FF72B1FD15D49C6841047C9E8B2D86AB08CD122D4A",
+        "size": 20939
+      }
     },
     "scam-with-your-friends": {
       "version": "1.0.2",
@@ -218,6 +223,6 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T12:33:11.159Z",
-  "serial": 1796905991
+  "generated": "2026-12-10T12:36:59.795Z",
+  "serial": 1796906219
 }
