@@ -33,7 +33,7 @@
       "signature": "3EYobvKP7F5xM13yqqr4yMhyuQyE5A90oQtlrGy7aV11NwHmc136vG3YQjEZpy9OX4+76VIZvMJzEV3I18IOdw=="
     },
     "scam-with-your-friends": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "enabled": true,
       "name": "Scam With Your Friends",
       "nameAr": "",
@@ -55,11 +55,11 @@
       ],
       "dependencies": [],
       "url": "https://api.marqan.org/launcher/v1/download",
-      "size": 443090,
-      "sha256": "A63B4552663C605F723EB3292A70CEB1B99702099276CEA6D4DD4DAB263A2107",
-      "release": "git_scam_with_your_friends_1_0_1",
-      "statement": "smsm-release-v2\ngit_scam_with_your_friends_1_0_1\ngit_scam_with_your_friends\n1.0.1\na63b4552663c605f723eb3292a70ceb1b99702099276cea6d4dd4dab263a2107\n443090\n4954910\nScam With Your Friends\nScam With Your Friends\nScam With Your Friends.exe\nScam With Your Friends\nswyf\n0\nsubscriber\ntext\n0\n443090",
-      "signature": "Mxbzm6hMpzt+yM1EiEjLfQHZyaHqwu+8jG5lyIPbbrCdyD2i5g8aMf57VlKH5juchlSzYtTKlQyK/64d8hlfbw=="
+      "size": 444898,
+      "sha256": "F420FA706B4B04F3AE62F57172700C5EF849C4973159A53F00F84F2BFD16C837",
+      "release": "git_scam_with_your_friends_1_0_2",
+      "statement": "smsm-release-v2\ngit_scam_with_your_friends_1_0_2\ngit_scam_with_your_friends\n1.0.2\nf420fa706b4b04f3ae62f57172700c5ef849c4973159a53f00f84f2bfd16c837\n444898\n4954910\nScam With Your Friends\nScam With Your Friends\nScam With Your Friends.exe\nScam With Your Friends\nswyf\n0\nsubscriber\ntext\n0\n444898",
+      "signature": "YAtIRoTtHFJHjMwIfZ72NYcklxlQTHZXCi3KZ2n8m7I82DeQEFu/elwPaOOMWge9QbyzSlKsydlTZz4mvoMrSw=="
     },
     "suzy-says": {
       "version": "0.1.0",
@@ -154,6 +154,6 @@
       "signature": "KjgaKJ4djkqXWExJxasS5wzGZiduk8ZoYXQLixJiVxUaoZ8Kc12AZIFGylnuCBGa1DZW7bTQbs5SWAnMmMXi3Q=="
     }
   },
-  "generated": "2026-12-10T09:24:57.587Z",
-  "serial": 1796894697
+  "generated": "2026-12-10T09:41:25.930Z",
+  "serial": 1796895685
 }
