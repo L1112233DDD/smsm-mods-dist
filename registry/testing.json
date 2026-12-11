@@ -77,6 +77,49 @@
         ]
       }
     },
+    "red-dead-redemption-2": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Red Dead Redemption 2",
+      "nameAr": "ريد ديد ريدمبشن 2",
+      "kind": "text",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "1174180",
+        "folder": "Red Dead Redemption 2",
+        "exe": "RDR2.exe",
+        "process": "RDR2"
+      },
+      "compat": [
+        {
+          "steamBuild": "13773296"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/red-dead-redemption-2-v1.0.0/red-dead-redemption-2-1.0.0.zip",
+      "size": 7373169,
+      "sha256": "494DF5609A35F22438A1EEE092752114F5E08BD7550716E0226BD3451F485E8D",
+      "release": "git_red_dead_redemption_2_1_0_0",
+      "statement": "smsm-release-v4\ngit_red_dead_redemption_2_1_0_0\ngit_red_dead_redemption_2\n1.0.0\n494df5609a35f22438a1eee092752114f5e08bd7550716e0226bd3451f485e8d\n7373169\n1174180\nsteam\n\nRed Dead Redemption 2\nRed Dead Redemption 2\nRDR2.exe\nRDR2\nrules\n13773296\nfree\ntext\n0\n7373169\ndinput8.dll|smsm_ar.asi|smsm_ar/*\nRDR2.exe\n",
+      "signature": "pU1nkRjk5qNO3q7m1RiD/dn/nyeAe4gMSWvFVw5gud+LsjgxwONSGrPz1XT7vf3awyeiXRpSlwN8bGzE7AUtZg==",
+      "card": {
+        "tagline": "تعريب نصوص القصة. لا تدخل Red Dead Online والتعريب مثبّت.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/1174180"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/red-dead-redemption-2-70cb7b622886.jpg",
+        "sha256": "70CB7B62288617FD6461CF09DA34F54D85DC7BA11E8F460B3D62302B9F7852E5",
+        "size": 16612
+      }
+    },
     "scam-with-your-friends": {
       "version": "1.0.2",
       "enabled": true,
@@ -283,6 +326,6 @@
       }
     }
   },
-  "generated": "2026-12-10T19:41:45.510Z",
-  "serial": 1796931705
+  "generated": "2026-12-11T11:42:06.948Z",
+  "serial": 1796989326
 }
