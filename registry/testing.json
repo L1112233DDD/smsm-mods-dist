@@ -115,9 +115,9 @@
         ]
       },
       "cover": {
-        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/red-dead-redemption-2-70cb7b622886.jpg",
-        "sha256": "70CB7B62288617FD6461CF09DA34F54D85DC7BA11E8F460B3D62302B9F7852E5",
-        "size": 16612
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/red-dead-redemption-2-968ed404955d.jpg",
+        "sha256": "968ED404955D6EA623257650F30092E126FDD066EFF4C8B3E15DC218E28AD710",
+        "size": 43479
       }
     },
     "scam-with-your-friends": {
@@ -326,6 +326,6 @@
       }
     }
   },
-  "generated": "2026-12-11T11:42:06.948Z",
-  "serial": 1796989326
+  "generated": "2026-12-11T11:45:26.669Z",
+  "serial": 1796989526
 }
