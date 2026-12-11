@@ -33,7 +33,7 @@
       "signature": "3EYobvKP7F5xM13yqqr4yMhyuQyE5A90oQtlrGy7aV11NwHmc136vG3YQjEZpy9OX4+76VIZvMJzEV3I18IOdw=="
     },
     "edith-finch": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "enabled": true,
       "name": "What Remains of Edith Finch",
       "nameAr": "",
@@ -56,18 +56,13 @@
       ],
       "dependencies": [],
       "url": "https://api.marqan.org/launcher/v1/download",
-      "size": 168375763,
-      "sha256": "80FE16D7952CDF0577B36C732241DC44D3C9398765D5AE69958B3E6B9C90F0DB",
-      "release": "git_edith_finch_1_0_0",
-      "statement": "smsm-release-v2\ngit_edith_finch_1_0_0\ngit_edith_finch\n1.0.0\n80fe16d7952cdf0577b36c732241dc44d3c9398765d5ae69958b3e6b9c90f0db\n168375763\n501300\nWhat Remains of Edith Finch\nEdithFinch\nFinchGame.exe\nFinchGame\npak\n1905104\nsubscriber\nvoice\n0\n168375763",
-      "signature": "Sz99jRskljN7zg6W1/f+WfFcRi0WrelavlUXHEAunwfrUwvq60nmr4F6bzXJ6lRjfnnhdc9j0nK5zgKdG3eQiA==",
-      "cover": {
-        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/edith-finch-8be9c46b9553.jpg",
-        "sha256": "8BE9C46B9553F6CAA7DB30FF72B1FD15D49C6841047C9E8B2D86AB08CD122D4A",
-        "size": 20939
-      },
+      "size": 227411158,
+      "sha256": "7D6FFD69F6933363E9F08BB303336596D6FC398F46D1CE82B4367CA1CBBB44DE",
+      "release": "git_edith_finch_1_1_0",
+      "statement": "smsm-release-v2\ngit_edith_finch_1_1_0\ngit_edith_finch\n1.1.0\n7d6ffd69f6933363e9f08bb303336596d6fc398f46d1ce82b4367ca1cbbb44de\n227411158\n501300\nWhat Remains of Edith Finch\nEdithFinch\nFinchGame.exe\nFinchGame\npak\n1905104\nsubscriber\nvoice\n0\n227411158",
+      "signature": "YtBIkEawF9CVFqMozsXvR+ZBW2sMzFjIVBda6rH7KvVfavv8/n9ZSyVRWR0vuEHEqzl+i6/iS/iZPR42ydwERA==",
       "card": {
-        "tagline": "تعريب كامل ودبلجة سعودية.",
+        "tagline": "تعريب ودبلجة عربية للعبة، مع صور وخرائط ونصوص وأصوات مُحسَّنة.",
         "isNew": true,
         "links": [
           {
@@ -75,6 +70,11 @@
             "url": "https://store.steampowered.com/app/501300"
           }
         ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/edith-finch-8be9c46b9553.jpg",
+        "sha256": "8BE9C46B9553F6CAA7DB30FF72B1FD15D49C6841047C9E8B2D86AB08CD122D4A",
+        "size": 20939
       }
     },
     "red-dead-redemption-2": {
@@ -326,6 +326,6 @@
       }
     }
   },
-  "generated": "2026-12-11T11:46:10.213Z",
-  "serial": 1796989570
+  "generated": "2026-12-11T23:39:48.994Z",
+  "serial": 1797032388
 }
