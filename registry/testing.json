@@ -78,11 +78,11 @@
       }
     },
     "nightmare-house": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "enabled": true,
       "name": "Nightmare House: The Original Mod",
       "nameAr": "",
-      "kind": "voice",
+      "kind": "text",
       "access": "free",
       "modType": "rules",
       "game": {
@@ -100,12 +100,12 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/nightmare-house-v1.0.1/nightmare-house-1.0.1.zip",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/nightmare-house-v1.0.2/nightmare-house-1.0.2.zip",
       "size": 151305743,
       "sha256": "8062F876DB6BBB6D6428635F45E06E9F22C91F166E414CDF386B37DAC3FE9E8F",
-      "release": "git_nightmare_house_1_0_1",
-      "statement": "smsm-release-v4\ngit_nightmare_house_1_0_1\ngit_nightmare_house\n1.0.1\n8062f876db6bbb6d6428635f45e06e9f22c91f166e414cdf386b37dac3fe9e8f\n151305743\n2954780\nsteam\n\nNightmare House: The Original Mod\nNightmare House Source\nhl2.exe\nhl2\nrules\n16674409\nfree\nvoice\n0\n151305743\nNH/resource/*|NH/scripts/*|NH/materials/**|NH/sound/**\nhl2.exe\nrefuse-other-build",
-      "signature": "KsNBuBsErWmaG/8YWEg5MWnWHPCe0haUwNPK8GDV5aiXcAjFgYvEx6Mh0yUnN1yHX2lVvH9sma8dzXQHrbhZ/Q==",
+      "release": "git_nightmare_house_1_0_2",
+      "statement": "smsm-release-v4\ngit_nightmare_house_1_0_2\ngit_nightmare_house\n1.0.2\n8062f876db6bbb6d6428635f45e06e9f22c91f166e414cdf386b37dac3fe9e8f\n151305743\n2954780\nsteam\n\nNightmare House: The Original Mod\nNightmare House Source\nhl2.exe\nhl2\nrules\n16674409\nfree\ntext\n0\n151305743\nNH/resource/*|NH/scripts/*|NH/materials/**|NH/sound/**\nhl2.exe\nrefuse-other-build",
+      "signature": "iQC+W9rnMvEet5hRdxpC5N5kHHmhIPaM+7u0+N9BFLquPM9vm4pUmrfbH6ZzA2cEwlBzdX1RxjogGTkgllk05A==",
       "card": {
         "tagline": "تعريب سعودي كامل ودبلجة صوتية لكل الشخصيات للعبة Nightmare House.",
         "isNew": true,
@@ -371,6 +371,6 @@
       }
     }
   },
-  "generated": "2026-12-13T14:53:07.071Z",
-  "serial": 1797173587
+  "generated": "2026-12-13T14:55:28.577Z",
+  "serial": 1797173728
 }
