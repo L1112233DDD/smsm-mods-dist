@@ -77,6 +77,51 @@
         "size": 20939
       }
     },
+    "nightmare-house": {
+      "version": "1.0.0",
+      "enabled": false,
+      "name": "Nightmare House: The Original Mod",
+      "nameAr": "",
+      "kind": "voice",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "2954780",
+        "folder": "Nightmare House Source",
+        "exe": "hl2.exe",
+        "process": "hl2"
+      },
+      "compat": [
+        {
+          "steamBuild": "16674409",
+          "file": "NH/gameinfo.txt",
+          "sha256": "CD87D5D5E50C7F7B0258A21B3960411808183C17EF16D0A1D695664E2F2F549D"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/nightmare-house-v1.0.0/nightmare-house-1.0.0.zip",
+      "size": 151305743,
+      "sha256": "8062F876DB6BBB6D6428635F45E06E9F22C91F166E414CDF386B37DAC3FE9E8F",
+      "release": "git_nightmare_house_1_0_0",
+      "statement": "smsm-release-v4\ngit_nightmare_house_1_0_0\ngit_nightmare_house\n1.0.0\n8062f876db6bbb6d6428635f45e06e9f22c91f166e414cdf386b37dac3fe9e8f\n151305743\n2954780\nsteam\n\nNightmare House: The Original Mod\nNightmare House Source\nhl2.exe\nhl2\nrules\n16674409\nfree\nvoice\n0\n151305743\nNH/resource/*|NH/scripts/*|NH/materials/**|NH/sound/**\nhl2.exe\nrefuse-other-build",
+      "signature": "x6LqhZoy0L8324OKwBwsP/lyPI/hbuX30NN+FMrLv3AZDJZEtQcCZCi0/L+iHDziJPzlRlaYkamrYoGI5iqfLA==",
+      "card": {
+        "tagline": "تعريب سعودي كامل ودبلجة صوتية لكل الشخصيات للعبة Nightmare House.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/2954780"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/nightmare-house-92c40a558caa.jpg",
+        "sha256": "92C40A558CAA4EDF831C885C0E0A58D2EACBD03B815AAB7EA1A17DC968DC6639",
+        "size": 26442
+      }
+    },
     "red-dead-redemption-2": {
       "version": "1.0.0",
       "enabled": true,
@@ -326,6 +371,6 @@
       }
     }
   },
-  "generated": "2026-12-11T23:39:48.994Z",
-  "serial": 1797032388
+  "generated": "2026-12-13T14:47:54.433Z",
+  "serial": 1797173274
 }
