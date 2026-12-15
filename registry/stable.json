@@ -2,6 +2,51 @@
   "format": 1,
   "channel": "stable",
   "mods": {
+    "act-normal": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Act Normal Demo",
+      "nameAr": "تصرّف طبيعي",
+      "kind": "text",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "5425260",
+        "folder": "Act Normal Demo",
+        "exe": "ActNormal Demo.exe",
+        "process": "ActNormal Demo"
+      },
+      "compat": [
+        {
+          "steamBuild": "27419167",
+          "file": "GameAssembly.dll",
+          "sha256": "C200B90185F4A1CA5635F721694C9BEF0536BD0A879DBCD28BB38E3958DA4209"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/act-normal-v1.0.0/act-normal-1.0.0.zip",
+      "size": 37282433,
+      "sha256": "409143C13AB5FC80C19321A53C987EA7D0D3D451C81E235D23BAC3DFFAEC30BF",
+      "release": "git_act_normal_1_0_0",
+      "statement": "smsm-release-v4\ngit_act_normal_1_0_0\ngit_act_normal\n1.0.0\n409143c13ab5fc80c19321a53c987ea7d0d3d451c81e235d23bac3dffaec30bf\n37282433\n5425260\nsteam\n\nAct Normal Demo\nAct Normal Demo\nActNormal Demo.exe\nActNormal Demo\nrules\n27419167\nfree\ntext\n0\n37282433\nBepInEx/**|dotnet/**|winhttp.dll|doorstop_config.ini|.doorstop_version|changelog.txt|ActNormal Demo_Data/StreamingAssets/Languages/Arabic.json\nActNormal Demo.exe\n",
+      "signature": "CNx0oNJ/oAvgUmfDO+8UEZU0UT/e3HuCf1LqUOnch3vK3BZsambkrTFf9RDWRz+zC7PRbmmeuBcuixJLhL/m3g==",
+      "card": {
+        "tagline": "تعريب كامل للعبة Act Normal: القوائم والشاشات واللافتات والصور.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/5425260"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/act-normal-fd6c082166ae.jpg",
+        "sha256": "FD6C082166AEFEEC4F506A81614705CCDC9FA9D015EC7C918126ED7F44ABDA01",
+        "size": 42132
+      }
+    },
     "contraband-police": {
       "version": "1.0.0",
       "enabled": true,
@@ -371,6 +416,6 @@
       }
     }
   },
-  "generated": "2026-12-13T15:02:20.439Z",
-  "serial": 1797174140
+  "generated": "2026-12-15T20:23:38.430Z",
+  "serial": 1797366219
 }
