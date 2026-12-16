@@ -123,7 +123,7 @@
       }
     },
     "nightmare-house": {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "enabled": true,
       "name": "Nightmare House: The Original Mod",
       "nameAr": "",
@@ -145,12 +145,12 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/nightmare-house-v1.0.2/nightmare-house-1.0.2.zip",
-      "size": 151305743,
-      "sha256": "8062F876DB6BBB6D6428635F45E06E9F22C91F166E414CDF386B37DAC3FE9E8F",
-      "release": "git_nightmare_house_1_0_2",
-      "statement": "smsm-release-v4\ngit_nightmare_house_1_0_2\ngit_nightmare_house\n1.0.2\n8062f876db6bbb6d6428635f45e06e9f22c91f166e414cdf386b37dac3fe9e8f\n151305743\n2954780\nsteam\n\nNightmare House: The Original Mod\nNightmare House Source\nhl2.exe\nhl2\nrules\n16674409\nfree\ntext\n0\n151305743\nNH/resource/*|NH/scripts/*|NH/materials/**|NH/sound/**\nhl2.exe\nrefuse-other-build",
-      "signature": "q0m3CD0tFZmh+2SweRv4Z8KxrvnYUVUNJ/3CWaXcQ0eH1PoEcviQuX3mMf21t/Xbn/tJ3so9q7qhb9V4rinbTA==",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/nightmare-house-v1.0.3/nightmare-house-1.0.3.zip",
+      "size": 151305713,
+      "sha256": "E8A4D6439253CD4D8AE04EF2571CE69D4E286DAE2E08CD0779A9FD0858772430",
+      "release": "git_nightmare_house_1_0_3",
+      "statement": "smsm-release-v4\ngit_nightmare_house_1_0_3\ngit_nightmare_house\n1.0.3\ne8a4d6439253cd4d8ae04ef2571ce69d4e286dae2e08cd0779a9fd0858772430\n151305713\n2954780\nsteam\n\nNightmare House: The Original Mod\nNightmare House Source\nhl2.exe\nhl2\nrules\n16674409\nfree\ntext\n0\n151305713\nNH/resource/*|NH/scripts/*|NH/materials/**|NH/sound/**\nhl2.exe\nrefuse-other-build",
+      "signature": "zW8q9Ffj3cpU4F4sNYyfRw6EdLwQOboCt5xUcsXzW/rjfYT/jXel6bNu7wmY+IRgDBagk4pISPWa6X/LXNX+Xw==",
       "card": {
         "tagline": "تعريب سعودي كامل ودبلجة صوتية لكل الشخصيات للعبة Nightmare House.",
         "isNew": true,
@@ -168,7 +168,7 @@
       }
     },
     "red-dead-redemption-2": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "enabled": true,
       "name": "Red Dead Redemption 2",
       "nameAr": "ريد ديد ريدمبشن 2",
@@ -188,12 +188,12 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/red-dead-redemption-2-v1.0.0/red-dead-redemption-2-1.0.0.zip",
-      "size": 7373169,
-      "sha256": "494DF5609A35F22438A1EEE092752114F5E08BD7550716E0226BD3451F485E8D",
-      "release": "git_red_dead_redemption_2_1_0_0",
-      "statement": "smsm-release-v4\ngit_red_dead_redemption_2_1_0_0\ngit_red_dead_redemption_2\n1.0.0\n494df5609a35f22438a1eee092752114f5e08bd7550716e0226bd3451f485e8d\n7373169\n1174180\nsteam\n\nRed Dead Redemption 2\nRed Dead Redemption 2\nRDR2.exe\nRDR2\nrules\n13773296\nfree\ntext\n0\n7373169\ndinput8.dll|smsm_ar.asi|smsm_ar/*\nRDR2.exe\n",
-      "signature": "pU1nkRjk5qNO3q7m1RiD/dn/nyeAe4gMSWvFVw5gud+LsjgxwONSGrPz1XT7vf3awyeiXRpSlwN8bGzE7AUtZg==",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/red-dead-redemption-2-v1.0.1/red-dead-redemption-2-1.0.1.zip",
+      "size": 7365935,
+      "sha256": "565A373A8F5E9DCC103805B1AB1E1FA6770B8189C531A26C65EF4D3F04F5190D",
+      "release": "git_red_dead_redemption_2_1_0_1",
+      "statement": "smsm-release-v4\ngit_red_dead_redemption_2_1_0_1\ngit_red_dead_redemption_2\n1.0.1\n565a373a8f5e9dcc103805b1ab1e1fa6770b8189c531a26c65ef4d3f04f5190d\n7365935\n1174180\nsteam\n\nRed Dead Redemption 2\nRed Dead Redemption 2\nRDR2.exe\nRDR2\nrules\n13773296\nfree\ntext\n0\n7365935\ndinput8.dll|smsm_ar.asi|smsm_ar/*\nRDR2.exe\n",
+      "signature": "bnorpyfRwfjaoIKtDaak7sqZhHRaIDhQShUXHxFtLf+w89qq282qY74HDBcFDPJ8ihOJs13qrjTvE1LRqoNPJw==",
       "card": {
         "tagline": "تعريب نصوص القصة. لا تدخل Red Dead Online والتعريب مثبّت.",
         "isNew": true,
@@ -416,6 +416,6 @@
       }
     }
   },
-  "generated": "2026-12-15T20:23:38.430Z",
-  "serial": 1797366219
+  "generated": "2026-12-16T02:31:21.306Z",
+  "serial": 1797388282
 }
