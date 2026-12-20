@@ -47,6 +47,51 @@
         "size": 42132
       }
     },
+    "buckshot-roulette": {
+      "version": "0.1.1",
+      "enabled": true,
+      "name": "Buckshot Roulette",
+      "nameAr": "رولیت الخرطوش",
+      "kind": "text",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "2835570",
+        "folder": "Buckshot Roulette",
+        "exe": "Buckshot Roulette.exe",
+        "process": "Buckshot Roulette"
+      },
+      "compat": [
+        {
+          "steamBuild": "16736575",
+          "file": "Buckshot Roulette_windows/Buckshot Roulette.exe",
+          "sha256": "DF2F8A31BD469438A1A29F831945CCEA7B26963AB735F73B32936792207B1663"
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/buckshot-roulette-v0.1.1/buckshot-roulette-0.1.1.zip",
+      "size": 488338764,
+      "sha256": "70D15A3F2EF0CCC247D5AB3E86E738A86EC4C8B5891305FB8A3514E9EE512D50",
+      "release": "git_buckshot_roulette_0_1_1",
+      "statement": "smsm-release-v4\ngit_buckshot_roulette_0_1_1\ngit_buckshot_roulette\n0.1.1\n70d15a3f2ef0ccc247d5ab3e86e738a86ec4c8b5891305fb8a3514e9ee512d50\n488338764\n2835570\nsteam\n\nBuckshot Roulette\nBuckshot Roulette\nBuckshot Roulette.exe\nBuckshot Roulette\nrules\n16736575\nfree\ntext\n0\n488338764\nBuckshot Roulette_windows/Buckshot Roulette.exe\nBuckshot Roulette_windows/Buckshot Roulette.exe\nrefuse-other-build",
+      "signature": "9/7Odxik7WMhAIFjH6kam2e9WDjhCT96Y6BYLRohEhOWBGMTLsjUnv4fkbSXuMX8rjFP+XxdMySF0KfpYq84yQ==",
+      "card": {
+        "tagline": "تعريب كامل للعبة Buckshot Roulette: القوائم ونصوص اللعبة الفردية والجماعية.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/2835570"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/buckshot-roulette-be9e53d58027.jpg",
+        "sha256": "BE9E53D580270BE36DFBAA01612E1781F54D8E1EFE9EC0BF4EBA4EA27D1DF9AF",
+        "size": 71789
+      }
+    },
     "contraband-police": {
       "version": "1.0.0",
       "enabled": true,
@@ -416,6 +461,6 @@
       }
     }
   },
-  "generated": "2026-12-16T03:18:12.915Z",
-  "serial": 1797391093
+  "generated": "2026-12-20T02:38:54.425Z",
+  "serial": 1797734335
 }
