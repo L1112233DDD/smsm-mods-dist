@@ -218,13 +218,13 @@
       }
     },
     "re2-remake": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "enabled": true,
       "name": "Resident Evil 2 Remake",
       "nameAr": "ريزدنت إيفل 2 ريميك",
       "kind": "text",
       "access": "free",
-      "modType": "files",
+      "modType": "rules",
       "game": {
         "store": "steam",
         "appId": "883710",
@@ -234,17 +234,17 @@
       },
       "compat": [
         {
-          "any": true,
-          "note": "Steam build and exe hash not recorded yet: the game is not installed on the owner's PC."
+          "steamBuild": "11636119",
+          "note": "Recorded from a tester with the game installed (2026-12-23). A newer build only warns: the pack adds one patch pak."
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/re2-remake-v1.0.1/re2-remake-1.0.1.zip",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/re2-remake-v1.0.2/re2-remake-1.0.2.zip",
       "size": 523140515,
       "sha256": "67F1CE3672DA1BBE4B4FA4B5D92F4AFD6EB45540822BDE902316D8118EB33CA9",
-      "release": "git_re2_remake_1_0_1",
-      "statement": "smsm-release-v2\ngit_re2_remake_1_0_1\ngit_re2_remake\n1.0.1\n67f1ce3672da1bbe4b4fa4b5d92f4afd6eb45540822bde902316d8118eb33ca9\n523140515\n883710\nResident Evil 2 Remake\nRESIDENT EVIL 2  BIOHAZARD RE2\nre2.exe\nre2\nfiles\n0\nfree\ntext\n0\n523140515",
-      "signature": "BKg9TyB2oYJPGoA2eWSvuDB3bqz8eG+ZwwP1IyJo2D9SDJeDCsxvs8Ns359O6D/ISUHPy56pD+9HERMApPTVzg==",
+      "release": "git_re2_remake_1_0_2",
+      "statement": "smsm-release-v4\ngit_re2_remake_1_0_2\ngit_re2_remake\n1.0.2\n67f1ce3672da1bbe4b4fa4b5d92f4afd6eb45540822bde902316d8118eb33ca9\n523140515\n883710\nsteam\n\nResident Evil 2 Remake\nRESIDENT EVIL 2  BIOHAZARD RE2\nre2.exe\nre2\nrules\n11636119\nfree\ntext\n0\n523140515\nre_chunk_000.pak.patch_003.pak\nre2.exe\n",
+      "signature": "TEIq4hb01EI8A0xc46bm5OktjpBXcLqb1GMYSjoK5nKgqdyKktT33qg3WRoJp7nf/7lK0UBvD3E+a4I/lao2Sw==",
       "card": {
         "tagline": "دبلجة عربية كاملة للعبة Resident Evil 2 Remake لقصتي ليون وكلير.",
         "isNew": true,
@@ -510,6 +510,6 @@
       }
     }
   },
-  "generated": "2026-12-23T07:22:08.075Z",
-  "serial": 1798010528
+  "generated": "2026-12-23T08:52:57.655Z",
+  "serial": 1798015978
 }
