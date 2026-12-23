@@ -261,6 +261,50 @@
         "size": 57691
       }
     },
+    "re4-remake": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Resident Evil 4 Remake",
+      "nameAr": "ريزدنت إيفل 4 ريميك",
+      "kind": "text",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "2050650",
+        "folder": "RESIDENT EVIL 4  BIOHAZARD RE4",
+        "exe": "re4.exe",
+        "process": "re4"
+      },
+      "compat": [
+        {
+          "steamBuild": "22377325",
+          "note": "Recorded from a tester with the game installed (2026-12-23). A newer build only warns."
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/re4-remake-v1.0.0/re4-remake-1.0.0.zip",
+      "size": 614230374,
+      "sha256": "1AEC83D508043E9943D615846545DD34AD8AFF3299148F35B4C8CB327B9ED0C5",
+      "release": "git_re4_remake_1_0_0",
+      "statement": "smsm-release-v4\ngit_re4_remake_1_0_0\ngit_re4_remake\n1.0.0\n1aec83d508043e9943d615846545dd34ad8aff3299148f35b4c8cb327b9ed0c5\n614230374\n2050650\nsteam\n\nResident Evil 4 Remake\nRESIDENT EVIL 4  BIOHAZARD RE4\nre4.exe\nre4\nrules\n22377325\nfree\ntext\n0\n614230374\nnatives/**|dinput8.dll|re2_fw_config.txt|REFramework-LICENSE.txt\nre4.exe\n",
+      "signature": "BJUUfToAAdCRDJ75iHcAcVmQr852MAyTDarAuWPYZDK1Hl+cdLgfwgQncXTmvDtFwHpmereEVNIYB9Iln1mCtw==",
+      "card": {
+        "tagline": "دبلجة عربية كاملة للعبة Resident Evil 4 Remake. اختر الصوت English والترجمة العربية من إعدادات اللعبة.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/2050650"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/re4-remake-2790a676fc4e.jpg",
+        "sha256": "2790A676FC4EB2F65682D0DB1A7C02EA4DAE680CEE4B0F90F8DD73B0F8C6044B",
+        "size": 34266
+      }
+    },
     "red-dead-redemption-2": {
       "version": "1.0.1",
       "enabled": true,
@@ -510,6 +554,6 @@
       }
     }
   },
-  "generated": "2026-12-23T08:52:57.655Z",
-  "serial": 1798015978
+  "generated": "2026-12-23T09:31:51.100Z",
+  "serial": 1798018311
 }
