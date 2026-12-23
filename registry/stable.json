@@ -120,7 +120,12 @@
       "sha256": "73F6484283F57A87D9292DDDDD7B016C30002F2C38017D92B122A3A756C58C3E",
       "release": "rl_0d9a88fa82ec443d85f002a16979f2e7",
       "statement": "smsm-release-v2\nrl_0d9a88fa82ec443d85f002a16979f2e7\ntr_fab58508041e4b58a54e985463bc3cf9\n1.0.0\n73f6484283f57a87d9292ddddd7b016c30002f2c38017d92b122a3a756c58c3e\n318424576\n756800\nContraband Police\nContraband Police\nContrabandPolice.exe\nContrabandPolice\nbepinex-il2cpp\n22125903\nsubscriber\nvoice\n6628\n318402234",
-      "signature": "3EYobvKP7F5xM13yqqr4yMhyuQyE5A90oQtlrGy7aV11NwHmc136vG3YQjEZpy9OX4+76VIZvMJzEV3I18IOdw=="
+      "signature": "3EYobvKP7F5xM13yqqr4yMhyuQyE5A90oQtlrGy7aV11NwHmc136vG3YQjEZpy9OX4+76VIZvMJzEV3I18IOdw==",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/contraband-police-fb8d1811c055.jpg",
+        "sha256": "FB8D1811C055740C04F6FC27C7413D56B879B477F5ABDCC5A88DDC2E723FF55F",
+        "size": 63321
+      }
     },
     "edith-finch": {
       "version": "1.1.0",
@@ -505,6 +510,6 @@
       }
     }
   },
-  "generated": "2026-12-23T07:09:39.484Z",
-  "serial": 1798009780
+  "generated": "2026-12-23T07:22:08.075Z",
+  "serial": 1798010528
 }
