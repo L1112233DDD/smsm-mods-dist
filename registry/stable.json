@@ -127,6 +127,64 @@
         "size": 63321
       }
     },
+    "dying-light-2": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Dying Light 2",
+      "nameAr": "داينق لايت 2",
+      "kind": "text",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "534380",
+        "folder": "Dying Light 2",
+        "exe": "DyingLightGame_x64_rwdi.exe",
+        "process": "DyingLightGame_x64_rwdi"
+      },
+      "compat": [
+        {
+          "steamBuild": "27228168",
+          "note": "Recorded on a tester's PC (2026-12-23). The pack replaces game data, so another build is refused."
+        }
+      ],
+      "dependencies": [],
+      "parts": [
+        {
+          "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/dying-light-2-v1.0.0/dying-light-2-1.0.0.zip.001",
+          "size": 1900000000
+        },
+        {
+          "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/dying-light-2-v1.0.0/dying-light-2-1.0.0.zip.002",
+          "size": 1900000000
+        },
+        {
+          "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/dying-light-2-v1.0.0/dying-light-2-1.0.0.zip.003",
+          "size": 1018102880
+        }
+      ],
+      "size": 4818102880,
+      "sha256": "3C91FBF8E07AE4B67A6223F4D70434A097962B129D5E5956A9F791A931B3594F",
+      "release": "git_dying_light_2_1_0_0",
+      "statement": "smsm-release-v4\ngit_dying_light_2_1_0_0\ngit_dying_light_2\n1.0.0\n3c91fbf8e07ae4b67a6223f4d70434a097962b129d5e5956a9f791a931b3594f\n4818102880\n534380\nsteam\n\nDying Light 2\nDying Light 2\nDyingLightGame_x64_rwdi.exe\nDyingLightGame_x64_rwdi\nrules\n27228168\nfree\ntext\n0\n4818102880\nph/work/data_lang/speech_en/data/audio/*|ph/work/data/audio/meta.aesp|ph/source/data/Menu/Movies/**\nph/work/bin/x64/DyingLightGame_x64_rwdi.exe\nrefuse-other-build",
+      "signature": "1ZDQVXMGuSf6vnha//5Qmq1p4UAbcC1fiqanbo+zuX5edMi9DL0Rid10qRkECZUaORZlCO4HJU3XCc9kfQKtVQ==",
+      "card": {
+        "tagline": "دبلجة عربية كاملة للحوارات وفيديوهات القصة. اختر الصوت English من إعدادات اللعبة.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/534380"
+          }
+        ]
+      },
+      "keep": true,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/dying-light-2-f05b4ca7a035.jpg",
+        "sha256": "F05B4CA7A035796B646324EE0247E5CD3393DFD81D480CBE5B256F732102360E",
+        "size": 49524
+      }
+    },
     "edith-finch": {
       "version": "1.1.0",
       "enabled": true,
@@ -554,6 +612,6 @@
       }
     }
   },
-  "generated": "2026-12-23T09:31:51.100Z",
-  "serial": 1798018311
+  "generated": "2026-12-23T11:04:19.601Z",
+  "serial": 1798023860
 }
