@@ -213,11 +213,11 @@
       }
     },
     "re2-remake": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "enabled": true,
       "name": "Resident Evil 2 Remake",
       "nameAr": "ريزدنت إيفل 2 ريميك",
-      "kind": "voice",
+      "kind": "text",
       "access": "free",
       "modType": "files",
       "game": {
@@ -234,12 +234,12 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/re2-remake-v1.0.0/re2-remake-1.0.0.zip",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/re2-remake-v1.0.1/re2-remake-1.0.1.zip",
       "size": 523140515,
       "sha256": "67F1CE3672DA1BBE4B4FA4B5D92F4AFD6EB45540822BDE902316D8118EB33CA9",
-      "release": "git_re2_remake_1_0_0",
-      "statement": "smsm-release-v2\ngit_re2_remake_1_0_0\ngit_re2_remake\n1.0.0\n67f1ce3672da1bbe4b4fa4b5d92f4afd6eb45540822bde902316d8118eb33ca9\n523140515\n883710\nResident Evil 2 Remake\nRESIDENT EVIL 2  BIOHAZARD RE2\nre2.exe\nre2\nfiles\n0\nfree\nvoice\n0\n523140515",
-      "signature": "4Vc5RPCwYDqjK3semv+FUTjrAMDQbS+SDmJ/0Y6MnkY06AVq6Tpva8XezDRzopG4Z/wbIxhoKEKeJwdqKQWKyQ==",
+      "release": "git_re2_remake_1_0_1",
+      "statement": "smsm-release-v2\ngit_re2_remake_1_0_1\ngit_re2_remake\n1.0.1\n67f1ce3672da1bbe4b4fa4b5d92f4afd6eb45540822bde902316d8118eb33ca9\n523140515\n883710\nResident Evil 2 Remake\nRESIDENT EVIL 2  BIOHAZARD RE2\nre2.exe\nre2\nfiles\n0\nfree\ntext\n0\n523140515",
+      "signature": "BKg9TyB2oYJPGoA2eWSvuDB3bqz8eG+ZwwP1IyJo2D9SDJeDCsxvs8Ns359O6D/ISUHPy56pD+9HERMApPTVzg==",
       "card": {
         "tagline": "دبلجة عربية كاملة للعبة Resident Evil 2 Remake لقصتي ليون وكلير.",
         "isNew": true,
@@ -505,6 +505,6 @@
       }
     }
   },
-  "generated": "2026-12-23T06:58:03.765Z",
-  "serial": 1798009084
+  "generated": "2026-12-23T07:09:39.484Z",
+  "serial": 1798009780
 }
