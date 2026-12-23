@@ -363,6 +363,50 @@
         "size": 34266
       }
     },
+    "re6": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Resident Evil 6",
+      "nameAr": "ريزدنت إيفل 6",
+      "kind": "text",
+      "access": "free",
+      "modType": "mtarc",
+      "game": {
+        "store": "steam",
+        "appId": "221040",
+        "folder": "Resident Evil 6",
+        "exe": "BH6.exe",
+        "process": "BH6"
+      },
+      "compat": [
+        {
+          "steamBuild": "10112070",
+          "note": "Steam's public build on 2026-12-23. The patch merges entry by entry, so another build is not refused."
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/re6-v1.0.0/re6-1.0.0.zip",
+      "size": 2442157,
+      "sha256": "65CDF740F575F2B883171D16CF6E4D5B616918F22818E2591597CC216E985464",
+      "release": "git_re6_1_0_0",
+      "statement": "smsm-release-v2\ngit_re6_1_0_0\ngit_re6\n1.0.0\n65cdf740f575f2b883171d16cf6e4d5b616918f22818e2591597cc216e985464\n2442157\n221040\nResident Evil 6\nResident Evil 6\nBH6.exe\nBH6\nmtarc\n10112070\nfree\ntext\n0\n2442157",
+      "signature": "dzla+w1ek1+7jMtOrQFLD1uuH8+Gz+ifdTyOZjRo1HoT3jL1c43sUo/HavOfwaHrk5RLhlB618G/Im8nKlua2w==",
+      "card": {
+        "tagline": "تعريب كامل للنصوص. خلّ لغة النصوص English من إعدادات اللعبة.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/221040"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/re6-784b44351736.jpg",
+        "sha256": "784B443517363E633AE787565A65321A7D040AAEC9BA43FF99CAFDACEE70EEA8",
+        "size": 28170
+      }
+    },
     "red-dead-redemption-2": {
       "version": "1.0.1",
       "enabled": true,
@@ -612,6 +656,6 @@
       }
     }
   },
-  "generated": "2026-12-23T11:04:19.601Z",
-  "serial": 1798023860
+  "generated": "2026-12-23T11:55:13.075Z",
+  "serial": 1798026914
 }
