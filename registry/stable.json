@@ -212,6 +212,50 @@
         "size": 26442
       }
     },
+    "re2-remake": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Resident Evil 2 Remake",
+      "nameAr": "ريزدنت إيفل 2 ريميك",
+      "kind": "voice",
+      "access": "free",
+      "modType": "files",
+      "game": {
+        "store": "steam",
+        "appId": "883710",
+        "folder": "RESIDENT EVIL 2  BIOHAZARD RE2",
+        "exe": "re2.exe",
+        "process": "re2"
+      },
+      "compat": [
+        {
+          "any": true,
+          "note": "Steam build and exe hash not recorded yet: the game is not installed on the owner's PC."
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/re2-remake-v1.0.0/re2-remake-1.0.0.zip",
+      "size": 523140515,
+      "sha256": "67F1CE3672DA1BBE4B4FA4B5D92F4AFD6EB45540822BDE902316D8118EB33CA9",
+      "release": "git_re2_remake_1_0_0",
+      "statement": "smsm-release-v2\ngit_re2_remake_1_0_0\ngit_re2_remake\n1.0.0\n67f1ce3672da1bbe4b4fa4b5d92f4afd6eb45540822bde902316d8118eb33ca9\n523140515\n883710\nResident Evil 2 Remake\nRESIDENT EVIL 2  BIOHAZARD RE2\nre2.exe\nre2\nfiles\n0\nfree\nvoice\n0\n523140515",
+      "signature": "4Vc5RPCwYDqjK3semv+FUTjrAMDQbS+SDmJ/0Y6MnkY06AVq6Tpva8XezDRzopG4Z/wbIxhoKEKeJwdqKQWKyQ==",
+      "card": {
+        "tagline": "دبلجة عربية كاملة للعبة Resident Evil 2 Remake لقصتي ليون وكلير.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/883710"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/re2-remake-d5cdcb1a2656.jpg",
+        "sha256": "D5CDCB1A26567708C4DF5FC1C351F8B7CAC634C9F4E47225A7743E08EAC7DA69",
+        "size": 57691
+      }
+    },
     "red-dead-redemption-2": {
       "version": "1.0.1",
       "enabled": true,
@@ -461,6 +505,6 @@
       }
     }
   },
-  "generated": "2026-12-20T04:20:19.506Z",
-  "serial": 1797740420
+  "generated": "2026-12-23T06:58:03.765Z",
+  "serial": 1798009084
 }
