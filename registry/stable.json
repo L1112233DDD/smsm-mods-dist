@@ -407,6 +407,50 @@
         "size": 28170
       }
     },
+    "re9": {
+      "version": "1.0.0",
+      "enabled": true,
+      "name": "Resident Evil Requiem",
+      "nameAr": "ريزدنت إيفل ريكويم",
+      "kind": "voice",
+      "access": "subscriber",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "3764200",
+        "folder": "RESIDENT EVIL requiem BIOHAZARD requiem",
+        "exe": "re9.exe",
+        "process": "re9"
+      },
+      "compat": [
+        {
+          "steamBuild": "27285300",
+          "note": "Steam's public build on 2026-12-25. A newer build only warns."
+        }
+      ],
+      "dependencies": [],
+      "url": "https://api.marqan.org/launcher/v1/download",
+      "size": 665181611,
+      "sha256": "02477EE616AF692A440E961CCC5BB398D0A76EE76FC641F8FBEF37A205109DBE",
+      "release": "git_re9_1_0_0",
+      "statement": "smsm-release-v4\ngit_re9_1_0_0\ngit_re9\n1.0.0\n02477ee616af692a440e961ccc5bb398d0a76ee76fc641f8fbef37a205109dbe\n665181611\n3764200\nsteam\n\nResident Evil Requiem\nRESIDENT EVIL requiem BIOHAZARD requiem\nre9.exe\nre9\nrules\n27285300\nsubscriber\nvoice\n0\n665181611\npak_mods/ArabicDub_RE9.pak|dinput8.dll|REFramework-LICENSE.txt\nre9.exe\n",
+      "signature": "ZSx/mzCWAkk9ngUKBYP8Lco8Cni3eHVFidJwV0VeQb4hcQTb+qF4OGC3lznn6y7LpBWLWWrlncdAZiy4f7Hq8A==",
+      "card": {
+        "tagline": "دبلجة عربية للمشاهد والحوارات. خلّ الصوت English والنصوص العربية من إعدادات اللعبة.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/3764200"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/re9-2e65bacd9e65.jpg",
+        "sha256": "2E65BACD9E65FD8F1EBC890E040349E31602EF8A3F81A8569C8A51E46D335E7C",
+        "size": 53326
+      }
+    },
     "red-dead-redemption-2": {
       "version": "1.0.1",
       "enabled": true,
@@ -656,6 +700,6 @@
       }
     }
   },
-  "generated": "2026-12-23T11:55:13.075Z",
-  "serial": 1798026914
+  "generated": "2026-12-25T03:52:05.583Z",
+  "serial": 1798170726
 }
