@@ -48,7 +48,7 @@
       }
     },
     "alice-madness-returns": {
-      "version": "0.1.0",
+      "version": "0.2.0",
       "enabled": true,
       "name": "Alice: Madness Returns",
       "nameAr": "أليس: عودة الجنون",
@@ -68,14 +68,14 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/alice-madness-returns-v0.1.0/alice-madness-returns-0.1.0.zip",
-      "size": 324101857,
-      "sha256": "FD27F0E1AF248A253E64B27182AAA678BC258B0477BB56E818B0183E22315A60",
-      "release": "git_alice_madness_returns_0_1_0",
-      "statement": "smsm-release-v4\ngit_alice_madness_returns_0_1_0\ngit_alice_madness_returns\n0.1.0\nfd27f0e1af248a253e64b27182aaa678bc258b0477bb56e818b0183e22315a60\n324101857\ngm_alicemadnessreturns\nother\n\nAlice: Madness Returns\nAlice Madness Returns\nAliceMadnessReturns.exe\nAliceMadnessReturns\nrules\n0\nfree\ntext\n0\n324101857\nGame/Alice2/AliceGame/CookedPC/**|Game/Alice2/AliceGame/Localization/INT/*\nGame/Alice2/Binaries/Win32/AliceMadnessReturns.exe\n",
-      "signature": "ONW4cxlFW53O2Lxjv1IFkGyT7rSa41+TRHYGbl93HPMqNMoVJkILABLE/ptzPxgMeJKUDj4BiNA67WtTv8Bmjw==",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/alice-madness-returns-v0.2.0/alice-madness-returns-0.2.0.zip",
+      "size": 38483546,
+      "sha256": "A3505549FF7A0D3730832BC655D5EAC31E4C87CD777585D660AEC29DD2C2FE0F",
+      "release": "git_alice_madness_returns_0_2_0",
+      "statement": "smsm-release-v4\ngit_alice_madness_returns_0_2_0\ngit_alice_madness_returns\n0.2.0\na3505549ff7a0d3730832bc655d5eac31e4c87cd777585d660aec29dd2c2fe0f\n38483546\ngm_alicemadnessreturns\nother\n\nAlice: Madness Returns\nAlice Madness Returns\nAliceMadnessReturns.exe\nAliceMadnessReturns\nrules\n0\nfree\ntext\n0\n38483546\nGame/Alice2/Binaries/Win32/dinput8.dll|Game/Alice2/Binaries/Win32/smsm_ar/**\nGame/Alice2/Binaries/Win32/AliceMadnessReturns.exe\n",
+      "signature": "QdmUfVboCFbRh2Vop2z+a7jP8LFO2B/c/HkaiK0oK6QWC0w/dopQ5qWqG9g5JGuWhJxlK3wtyKDcRNg8xlv/yw==",
       "card": {
-        "tagline": "تعريب القصة والقوائم وكلام الشخصيات ودليل اللعبة.",
+        "tagline": "تعريب القصة والقوائم وكلام الشخصيات ودليل اللعبة واللافتات والأوراق.",
         "isNew": true
       },
       "cover": {
@@ -737,6 +737,6 @@
       }
     }
   },
-  "generated": "2026-12-26T08:11:14.406Z",
-  "serial": 1798272675
+  "generated": "2026-12-26T08:32:35.363Z",
+  "serial": 1798273956
 }
