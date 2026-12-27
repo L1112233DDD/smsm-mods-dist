@@ -84,6 +84,50 @@
         "size": 33641
       }
     },
+    "all-passengers-buckle-up": {
+      "version": "0.1.0",
+      "enabled": true,
+      "name": "All Passengers Buckle Up (Demo)",
+      "nameAr": "كل الركاب اربطوا الأحزمة",
+      "kind": "text",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "5734740",
+        "folder": "ALL PASSENGERS BUCKLE UP Demo",
+        "exe": "TrashJet-Win64-Shipping.exe",
+        "process": "TrashJet-Win64-Shipping"
+      },
+      "compat": [
+        {
+          "steamBuild": "27472029",
+          "note": "Played on this build (2026-12-27). On another build the loader leaves the game in English."
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/all-passengers-buckle-up-v0.1.0/all-passengers-buckle-up-0.1.0.zip",
+      "size": 3979232,
+      "sha256": "98E5F14338464013D3844B4357A8897BC85063313EC8D6F0B3AEB89B2CF67E5F",
+      "release": "git_all_passengers_buckle_up_0_1_0",
+      "statement": "smsm-release-v4\ngit_all_passengers_buckle_up_0_1_0\ngit_all_passengers_buckle_up\n0.1.0\n98e5f14338464013d3844b4357a8897bc85063313ec8d6f0b3aeb89b2cf67e5f\n3979232\n5734740\nsteam\n\nAll Passengers Buckle Up (Demo)\nALL PASSENGERS BUCKLE UP Demo\nTrashJet-Win64-Shipping.exe\nTrashJet-Win64-Shipping\nrules\n27472029\nfree\ntext\n0\n3979232\nTrashJet/Binaries/Win64/version.dll|TrashJet/Binaries/Win64/smsm_ar/delta.bin|TrashJet/Content/Paks/~mods/SmsmArabic_P.pak|TrashJet/Content/Paks/~mods/SmsmArabic_P.utoc|TrashJet/Content/Paks/~mods/SmsmArabic_P.ucas\nTrashJet/Binaries/Win64/TrashJet-Win64-Shipping.exe\n",
+      "signature": "qz9QUNZwrPPEHC9ZqugABQMfy/HtRB0uqlHfzcNrfPF/+LwaY82NN+OcgFWNztkHFS0LjMHz38JexnPKnQZI2g==",
+      "card": {
+        "tagline": "تعريب القوائم وأسماء الركاب واللافتات وكتابة الطيارة والشعار.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/5734740"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/all-passengers-buckle-up-8c05550efdce.jpg",
+        "sha256": "8C05550EFDCEBFEAB160370C94016101D259995841E3DC8855BC86514F87255A",
+        "size": 42443
+      }
+    },
     "buckshot-roulette": {
       "version": "0.2.0",
       "enabled": true,
@@ -737,6 +781,6 @@
       }
     }
   },
-  "generated": "2026-12-26T08:32:35.363Z",
-  "serial": 1798273956
+  "generated": "2026-12-27T13:48:08.143Z",
+  "serial": 1798379289
 }
