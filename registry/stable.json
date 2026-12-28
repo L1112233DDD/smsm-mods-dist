@@ -819,12 +819,12 @@
         ]
       },
       "cover": {
-        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/the-walking-dead-season-two-e7122da724aa.jpg",
-        "sha256": "E7122DA724AAD79A59F58A674F2584C72CD9E84E8FFC928FD4193B75C9ABA11F",
-        "size": 23140
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/the-walking-dead-season-two-b1d2dd3a6050.jpg",
+        "sha256": "B1D2DD3A6050D83EEBADDAFC12D8E572A1D1BAE9E88E0CCEC32BF78CA110D534",
+        "size": 60409
       }
     }
   },
-  "generated": "2026-12-28T09:02:33.028Z",
-  "serial": 1798448554
+  "generated": "2026-12-28T19:07:57.992Z",
+  "serial": 1798484877
 }
