@@ -311,6 +311,50 @@
         "size": 20939
       }
     },
+    "hands-over": {
+      "version": "0.1.0",
+      "enabled": true,
+      "name": "HANDS OVER",
+      "nameAr": "هاندز أوفر",
+      "kind": "text",
+      "access": "free",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "4661070",
+        "folder": "HANDS OVER",
+        "exe": "Hands Over.exe",
+        "process": "Hands Over"
+      },
+      "compat": [
+        {
+          "steamBuild": "27508662",
+          "note": "Seen in game on this build (2026-12-28). On changed game files the loader leaves them in English."
+        }
+      ],
+      "dependencies": [],
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/hands-over-v0.1.0/hands-over-0.1.0.zip",
+      "size": 9932742,
+      "sha256": "8897189B35FA1BDBA7E544EFD9BD228CD6F5DA6321DC9C16827A0576633FC6E2",
+      "release": "git_hands_over_0_1_0",
+      "statement": "smsm-release-v4\ngit_hands_over_0_1_0\ngit_hands_over\n0.1.0\n8897189b35fa1bdba7e544efd9bd228cd6f5da6321dc9c16827a0576633fc6e2\n9932742\n4661070\nsteam\n\nHANDS OVER\nHANDS OVER\nHands Over.exe\nHands Over\nrules\n27508662\nfree\ntext\n0\n9932742\nversion.dll|smsm_ar/*|Hands Over_Data/smsm.textures.ar.resS|Hands Over_Data/smsmarabic1.textures.resS\nHands Over.exe\n",
+      "signature": "sFx5X2LzO3eZxLp7hA8WOfmhO4vRg8PfldO7yi96Oo3+ogqs81JxlDOyuwRzWDQDGRLmK3Vf7ZnFBfWHAgY5lQ==",
+      "card": {
+        "tagline": "تعريب القوائم والنصوص واللافتات والمجلات والشعار.",
+        "isNew": true,
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/4661070"
+          }
+        ]
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/L1112233DDD/smsm-mods-dist/main/covers/hands-over-d82ff504a086.jpg",
+        "sha256": "D82FF504A086E56F79BAB42F5E90DC99CD69C4005C28D435AA3A15FDBF37E3A7",
+        "size": 28118
+      }
+    },
     "nightmare-house": {
       "version": "1.0.3",
       "enabled": true,
@@ -781,6 +825,6 @@
       }
     }
   },
-  "generated": "2026-12-27T13:48:08.143Z",
-  "serial": 1798379289
+  "generated": "2026-12-28T09:02:33.028Z",
+  "serial": 1798448554
 }
