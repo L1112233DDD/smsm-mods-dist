@@ -128,6 +128,35 @@
         "size": 42443
       }
     },
+    "all-passengers-buckle-up-voice": {
+      "version": "0.1.0",
+      "enabled": true,
+      "name": "All Passengers Buckle Up (Demo)",
+      "nameAr": "كل الركاب اربطوا الأحزمة",
+      "kind": "voice",
+      "access": "subscriber",
+      "modType": "rules",
+      "game": {
+        "store": "steam",
+        "appId": "5734740",
+        "folder": "ALL PASSENGERS BUCKLE UP Demo",
+        "exe": "TrashJet-Win64-Shipping.exe",
+        "process": "TrashJet-Win64-Shipping"
+      },
+      "compat": [
+        {
+          "steamBuild": "27472029",
+          "note": "Played on this build together with the text mod (2026-12-29)."
+        }
+      ],
+      "dependencies": [],
+      "url": "https://api.marqan.org/launcher/v1/download",
+      "size": 46309038,
+      "sha256": "15664D354EFD8ADD4828AF45407E080B2F596A83B8D24C236999716A54FC9CA6",
+      "release": "git_all_passengers_buckle_up_voice_0_1_0",
+      "statement": "smsm-release-v4\ngit_all_passengers_buckle_up_voice_0_1_0\ngit_all_passengers_buckle_up_voice\n0.1.0\n15664d354efd8add4828af45407e080b2f596a83b8d24c236999716a54fc9ca6\n46309038\n5734740\nsteam\n\nAll Passengers Buckle Up (Demo)\nALL PASSENGERS BUCKLE UP Demo\nTrashJet-Win64-Shipping.exe\nTrashJet-Win64-Shipping\nrules\n27472029\nsubscriber\nvoice\n0\n46309038\nTrashJet/Binaries/Win64/dwmapi.dll|TrashJet/Binaries/Win64/ue4ss/**|TrashJet/Binaries/Win64/ArabicBotVoices/**\nTrashJet/Binaries/Win64/TrashJet-Win64-Shipping.exe\n",
+      "signature": "mETpdocUPhJ5eg/+1+Y0tlFcA3qefIrElEHN/awLJqWQYQ+ksIM7gt6zD81ylMG8lzIMdP/7zFDM9uppoS39KA=="
+    },
     "buckshot-roulette": {
       "version": "0.2.0",
       "enabled": true,
@@ -825,6 +854,6 @@
       }
     }
   },
-  "generated": "2026-12-28T21:32:14.429Z",
-  "serial": 1798493535
+  "generated": "2026-12-28T22:24:40.956Z",
+  "serial": 1798496681
 }
