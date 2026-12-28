@@ -85,7 +85,7 @@
       }
     },
     "all-passengers-buckle-up": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "enabled": true,
       "name": "All Passengers Buckle Up (Demo)",
       "nameAr": "كل الركاب اربطوا الأحزمة",
@@ -106,12 +106,12 @@
         }
       ],
       "dependencies": [],
-      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/all-passengers-buckle-up-v0.1.0/all-passengers-buckle-up-0.1.0.zip",
+      "url": "https://github.com/L1112233DDD/smsm-mods-dist/releases/download/all-passengers-buckle-up-v0.1.1/all-passengers-buckle-up-0.1.1.zip",
       "size": 3979232,
       "sha256": "98E5F14338464013D3844B4357A8897BC85063313EC8D6F0B3AEB89B2CF67E5F",
-      "release": "git_all_passengers_buckle_up_0_1_0",
-      "statement": "smsm-release-v4\ngit_all_passengers_buckle_up_0_1_0\ngit_all_passengers_buckle_up\n0.1.0\n98e5f14338464013d3844b4357a8897bc85063313ec8d6f0b3aeb89b2cf67e5f\n3979232\n5734740\nsteam\n\nAll Passengers Buckle Up (Demo)\nALL PASSENGERS BUCKLE UP Demo\nTrashJet-Win64-Shipping.exe\nTrashJet-Win64-Shipping\nrules\n27472029\nfree\ntext\n0\n3979232\nTrashJet/Binaries/Win64/version.dll|TrashJet/Binaries/Win64/smsm_ar/delta.bin|TrashJet/Content/Paks/~mods/SmsmArabic_P.pak|TrashJet/Content/Paks/~mods/SmsmArabic_P.utoc|TrashJet/Content/Paks/~mods/SmsmArabic_P.ucas\nTrashJet/Binaries/Win64/TrashJet-Win64-Shipping.exe\n",
-      "signature": "qz9QUNZwrPPEHC9ZqugABQMfy/HtRB0uqlHfzcNrfPF/+LwaY82NN+OcgFWNztkHFS0LjMHz38JexnPKnQZI2g==",
+      "release": "git_all_passengers_buckle_up_0_1_1",
+      "statement": "smsm-release-v4\ngit_all_passengers_buckle_up_0_1_1\ngit_all_passengers_buckle_up\n0.1.1\n98e5f14338464013d3844b4357a8897bc85063313ec8d6f0b3aeb89b2cf67e5f\n3979232\n5734740\nsteam\n\nAll Passengers Buckle Up (Demo)\nALL PASSENGERS BUCKLE UP Demo\nTrashJet-Win64-Shipping.exe\nTrashJet-Win64-Shipping\nrules\n27472029\nfree\ntext\n0\n3979232\nTrashJet/Binaries/Win64/version.dll|TrashJet/Binaries/Win64/smsm_ar/delta.bin|TrashJet/Content/Paks/~mods/SmsmArabic_P.pak|TrashJet/Content/Paks/~mods/SmsmArabic_P.utoc|TrashJet/Content/Paks/~mods/SmsmArabic_P.ucas|TrashJet/Binaries/Win64/dwmapi.dll|TrashJet/Binaries/Win64/ue4ss/**|TrashJet/Binaries/Win64/ArabicBotVoices/**\nTrashJet/Binaries/Win64/TrashJet-Win64-Shipping.exe\n",
+      "signature": "5pWOHCOoI5Y3cfytEvr2vJUf7MlMZ5xxOKT6gSDYnBeOMk0gbutfz9Zh547E85mB/afaFt87BPyazkuySvF4Aw==",
       "card": {
         "tagline": "تعريب القوائم وأسماء الركاب واللافتات وكتابة الطيارة والشعار.",
         "isNew": true,
@@ -825,6 +825,6 @@
       }
     }
   },
-  "generated": "2026-12-28T19:07:57.992Z",
-  "serial": 1798484877
+  "generated": "2026-12-28T21:32:14.429Z",
+  "serial": 1798493535
 }
